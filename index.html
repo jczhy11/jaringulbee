@@ -983,10 +983,10 @@ function lvUp(o){if(lv()>o){const rest=Object.keys(PN).filter(n=>!S.col.includes
 function earn(n,q){const o=lv();S.coin+=n;S.earned+=n;if(!q)toast('+'+W(n)+' P');lvUp(o)}
 function gain(n){earn(n)}
 const ORD=['bud','date','ex','limit','home'];
-const go=s=>{if(s==='home'){S.tab=0;S.setupDone=true;}S.cu=1;const d=ORD.indexOf(s)>ORD.indexOf(S.step)?'f':'b';if(s==='limit'){S.start=Math.max(1,av());S.fx=1}S.step=s;render(d);scrollTo(0,0);if(s==='home'&&S.setupDone&&!localStorage.getItem('jarinTutorialDone')){S.tutorialStep=0;S.modal='tutorial';render()}};
+const go=s=>{let completedSetup=false;if(s==='home'){S.tab=0;S.setupDone=true;completedSetup=!!S.setupFlow;S.setupFlow=false;}S.cu=1;const d=ORD.indexOf(s)>ORD.indexOf(S.step)?'f':'b';if(s==='limit'){S.start=Math.max(1,av());S.fx=1}S.step=s;render(d);scrollTo(0,0);if(s==='home'&&S.setupDone&&(completedSetup||!localStorage.getItem('jarinTutorialDone'))){S.tutorialStep=0;S.modal='tutorial';render()}};
 const back=()=>{const i=ORD.indexOf(S.step);if(i<=0){S.step='home';S.tab=0;S.modal=null;render('b');scrollTo(0,0);return}go(ORD[i-1])};
 function needSetup(){if(S.setupDone)return false;S.modal='setupPrompt';render();return true}
-function startSetup(){S.modal=null;go('bud')}
+function startSetup(){S.setupFlow=true;S.modal=null;go('bud')}
 
 const ic=p=>`<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
 const hd=(t,p)=>`<div class="hd"><button class="bk" aria-label="뒤로" onclick="back()">‹</button>${t}</div>${p?`<div class="pgb"><i style="width:${S.pp/3*100}%"></i><span class="av" style="left:${S.pp/3*100}%">${sp('base','',44)}</span></div><p class="qs">퀘스트 ${p}/3</p>`:''}`;
