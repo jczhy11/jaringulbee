@@ -694,7 +694,7 @@ p{line-height:1.62}
 .report-insight{display:flex;gap:12px;align-items:flex-start;background:#f5f8e9;border:1px solid #e9efd7;border-radius:20px;padding:15px 16px}
 .report-insight-icon{width:34px;height:34px;display:grid;place-items:center;flex:none;border-radius:12px;background:#e7f0ce;color:#668b2d;font-size:18px;font-weight:900}
 .report-insight b{display:block;font-size:14px;margin-bottom:3px}.report-insight p{margin:0;color:#727b64;font-size:12px;line-height:1.55}
-.report-empty{padding:24px 14px;text-align:center;color:var(--sb);font-size:13px;background:#faf8f5;border-radius:16px}
+.report-empty{padding:24px 14px;text-align:center;color:var(--sb);font-size:13px;line-height:1.8;background:#faf8f5;border-radius:16px}
 @media(max-width:360px){.report-total{font-size:29px}.report-cat{grid-template-columns:9px minmax(54px,1fr) 38px 72px;gap:6px}.report-stat b{font-size:16px}}
 
 @media(max-width:390px){.report-page{gap:15px}.report-hero{padding:22px 18px}.report-statrow{padding:15px 5px}.report-stat b{font-size:16px}.report-panel{padding:17px 14px}}
@@ -733,17 +733,17 @@ p{line-height:1.62}
 
 /* Purchase decision modal — aligned to Jarin Gulbi design system */
 .judge-overlay{align-items:center!important;justify-content:center!important;padding:18px!important;background:rgba(25,30,42,.42)!important;backdrop-filter:blur(5px)!important}
-.judge-sheet,.result-sheet{position:relative;width:min(100%,390px)!important;max-width:390px!important;max-height:calc(100dvh - 36px)!important;overflow:auto!important;padding:26px 22px 24px!important;border-radius:24px!important;background:var(--bg)!important;text-align:left!important;box-shadow:0 18px 52px rgba(29,36,64,.18)!important}
-.judge-head{display:flex;justify-content:space-between;align-items:flex-start;margin:0 0 18px}
+.judge-sheet,.result-sheet{position:relative;width:min(100%,390px)!important;max-width:390px!important;max-height:calc(100dvh - 36px)!important;overflow:auto!important;padding:20px 22px 18px!important;border-radius:24px!important;background:var(--bg)!important;text-align:left!important;box-shadow:0 18px 52px rgba(29,36,64,.18)!important}
+.judge-head{display:flex;justify-content:space-between;align-items:flex-start;margin:0 0 12px}
 .judge-kicker{margin:0 0 5px;color:var(--or2);font-size:10px;font-weight:700;letter-spacing:0}
 .judge-title{margin:0;font-size:21px;line-height:1.32;font-weight:700;letter-spacing:-.045em}
 .judge-question{margin:4px 0 0;color:var(--sb);font-size:14px;line-height:1.4;font-weight:400}
 .judge-close{position:absolute;right:17px;top:13px;width:32px;height:32px;border:0;border-radius:50%;background:transparent;color:#8b8f98;font-size:25px;line-height:1}
-.judge-fields{display:grid;gap:8px}.judge-sheet .inp{height:46px;margin:0;padding:0 13px;border:1px solid var(--ln);border-radius:12px;background:#fff;font-size:14px;font-weight:500;box-shadow:none}
-.judge-section{margin-top:14px}.judge-label{margin:0 0 6px;color:var(--sb);font-size:12px;font-weight:600}
-.judge-sheet .cats{margin:0;gap:6px}.judge-sheet .ct{min-height:68px;padding:6px 2px;border-radius:12px;background:#fff;gap:1px;font-size:11px;box-shadow:inset 0 0 0 1px var(--ln)}.judge-sheet .ct img{width:26px;height:26px}.judge-sheet .ct.on{background:var(--pk);color:var(--or2);box-shadow:inset 0 0 0 1.3px var(--or)}
-.need-section{margin-top:13px}.judge-sheet .chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0}.judge-sheet .chip{min-height:40px;padding:7px 4px;border-radius:11px;background:#fff;box-shadow:inset 0 0 0 1px var(--ln);font-size:11px;white-space:nowrap}.judge-sheet .chip.on{background:var(--pk);color:var(--or2);box-shadow:inset 0 0 0 1.3px var(--or)}
-.judge-submit{display:flex;align-items:center;justify-content:center;gap:9px;height:48px;min-height:48px!important;margin:27px 0 0!important;padding:0 18px!important;border-radius:13px!important;background:var(--or)!important;color:#fff!important;font-size:15px!important;font-weight:700!important;box-shadow:none!important}.judge-submit span{font-size:18px}
+.judge-fields{display:grid;gap:7px}.judge-sheet .inp{height:42px;margin:0;padding:0 13px;border:1px solid var(--ln);border-radius:12px;background:#fff;font-size:14px;font-weight:500;box-shadow:none}
+.judge-section{margin-top:10px}.judge-label{margin:0 0 5px;color:var(--sb);font-size:12px;font-weight:600}
+.judge-sheet .cats{display:flex;flex-wrap:wrap;gap:6px;margin:0}.judge-sheet .ct{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:32px;padding:6px 12px;border-radius:999px;background:#fff;gap:0;font-size:12px;white-space:nowrap;box-shadow:inset 0 0 0 1px var(--ln)}.judge-sheet .ct img{display:none}.judge-sheet .ct.on{background:var(--pk);color:var(--or2);box-shadow:inset 0 0 0 1.3px var(--or)}
+.need-section{margin-top:10px}.judge-sheet .chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:0}.judge-sheet .chip{min-height:36px;padding:6px 4px;border-radius:11px;background:#fff;box-shadow:inset 0 0 0 1px var(--ln);font-size:11px;white-space:nowrap}.judge-sheet .chip.on{background:var(--pk);color:var(--or2);box-shadow:inset 0 0 0 1.3px var(--or)}
+.judge-submit{display:flex;align-items:center;justify-content:center;gap:9px;height:44px;min-height:44px!important;margin:15px 0 0!important;padding:0 18px!important;border-radius:13px!important;background:var(--or)!important;color:#fff!important;font-size:15px!important;font-weight:700!important;box-shadow:none!important}.judge-submit span{font-size:18px}
 .result-sheet{padding:28px 22px 22px!important}.result-status{display:inline-flex;align-items:center;gap:7px;margin:0 0 11px;padding:6px 10px;border-radius:999px;background:#eaf5e9;color:#347b42;font-size:12px;font-weight:700}.result-status.hold{background:#fff2df;color:#a66a16}.result-status.alt{background:#eaf2ff;color:#4774b7}.result-status-icon{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:currentColor;color:#fff;font-size:12px}
 .result-title{margin:0 34px 18px 0;font-size:22px;line-height:1.38;letter-spacing:-.045em;font-weight:700;color:var(--ink)}
 .result-product{display:flex;align-items:center;gap:12px;padding:13px;border:1px solid var(--ln);border-radius:15px;background:#fff}.result-product-mark{display:grid;place-items:center;flex:none;width:42px;height:42px;border-radius:12px;background:var(--pk);color:var(--or2);font-size:19px;font-weight:700}.result-product-copy{display:grid;gap:3px;min-width:0}.result-product-copy strong{font-size:15px;font-weight:700;letter-spacing:-.025em}.result-product-copy span{color:var(--sb);font-size:12px}
@@ -902,6 +902,44 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 @font-face{font-family:'Pretendard';src:url('./fonts/Pretendard-Black.otf') format('opentype');font-weight:900;font-style:normal;font-display:swap}
 </style>
 
+
+
+
+<style id="qa-remove-grocery-list-panel-border">
+/* 장보기 플랜의 장보기 리스트 카드 테두리 제거 */
+.grocery-page .grocery-list-panel{border:0!important;}
+</style>
+
+<style id="first-entry-tutorial">
+.tutorial-overlay{position:fixed;inset:0;z-index:9999;color:#fff;font-family:inherit;pointer-events:none}
+.tutorial-shade{position:fixed;inset:0;background:rgba(18,20,22,.78);z-index:1;pointer-events:none}
+.tutorial-focus{position:fixed;z-index:2;border:0;border-radius:14px;box-shadow:0 0 0 200vmax rgba(18,20,22,.78);pointer-events:none;transition:all .24s ease}
+.tutorial-focus.no-target{display:none}
+.tutorial-close{position:fixed;right:20px;top:calc(18px + env(safe-area-inset-top));width:40px;height:40px;border:0;background:transparent;color:#fff;font-size:32px;font-weight:300;line-height:1;z-index:6;pointer-events:auto}
+.tutorial-copy{position:fixed;left:24px;right:24px;top:12%;transform:none;z-index:3;text-align:center;pointer-events:none;text-shadow:0 1px 5px rgba(0,0,0,.25)}
+.tutorial-step{display:inline-flex;align-items:center;justify-content:center;padding:6px 12px;border-radius:999px;background:#FF7A1A;font-size:11px;letter-spacing:-.015em;font-weight:700;color:#FFFFFF;text-shadow:none;margin-bottom:10px}
+.tutorial-copy h2{font-size:21px;line-height:1.3;letter-spacing:-.6px;margin:0 auto 6px;color:#fff;font-weight:800;max-width:330px;word-break:keep-all}
+.tutorial-copy p{font-size:14px;line-height:1.5;color:rgba(255,255,255,.92);margin:0 auto;max-width:320px;word-break:keep-all}
+.tutorial-footer{position:fixed;left:16px;right:16px;bottom:calc(38px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center;gap:11px;z-index:7;pointer-events:auto}
+.tutorial-dots{display:flex;align-items:center;justify-content:center;gap:8px;height:9px;transform:translateY(-35px)}
+.tutorial-dots i{display:block;width:7px;height:7px;border:1.5px solid rgba(255,255,255,.85);border-radius:50%}
+.tutorial-dots i.on{background:#F4BE98;border-color:#F4BE98}
+.tutorial-nav{display:flex;align-items:center;justify-content:center;gap:12px;transform:translateY(-15px)}
+.tutorial-nav button{border:0!important;border-radius:12px!important;height:42px!important;min-width:108px!important;padding:0 20px!important;font:700 14px inherit!important;box-shadow:none!important}
+.tutorial-prev{background:#fff!important;color:#333333!important}
+.tutorial-prev:disabled{opacity:.45}
+.tutorial-next{background:#E98245!important;color:#FFFFFF!important}
+.tutorial-start{position:static;z-index:7;text-align:center;color:#aaa;font-size:13px;font-weight:600;pointer-events:auto;line-height:18px}
+.tutorial-start button{border:0!important;background:transparent!important;color:#aaa!important;font:600 13px inherit!important;padding:2px 16px!important;box-shadow:none!important}
+@media(max-height:680px){
+ .tutorial-copy{top:10%}
+ .tutorial-copy h2{font-size:19px}
+ .tutorial-copy p{font-size:13px}
+ .tutorial-footer{bottom:calc(32px + env(safe-area-inset-bottom));gap:8px}
+ .tutorial-nav button{height:38px!important;min-width:100px!important}
+}
+</style>
+
 </head>
 <body>
 <div id="app"></div>
@@ -913,10 +951,12 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const E=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const W=n=>Math.round(n).toLocaleString('ko-KR'),DW='일월화수목금토',RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const td=new Date();td.setHours(0,0,0,0);const add=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
-let S={step:'home',bud:191600,pick:add(td,8),cm:null,tab:0,adding:false,j:null,snd:true,start:131600,pp:0,xp:650,earned:3250,theme:'d',owned:['d'],buy:null,streak:3,last:'',onb:0,introSeen:0,setupDone:false,box:0,fx:0,pulse:0,fresh:-1,coin:3240,pl:{a:1,b:1,c:0},mb:320000,tp:0,cu:1,plDone:0,mcl:[0,0,0,0],col:['base','happy','cheer'],gb:0,groceryList:[],modal:null,proofUrl:'',bf:'all',cd:null,pk:null,log:[{k:'buy',c:'drink',n:'아메리카노',p:4500,t:Date.now()-864e5},{k:'buy',c:'meal',n:'삼각김밥 세트',p:6800,t:Date.now()-2*864e5},{k:'hold',n:'무선 이어폰',p:59000,t:Date.now()-3*864e5}],ms:[{t:'장보기 리스트 먼저 쓰기',g:1,n:0,c:0,p:'list',r:30},{t:'배달 대신 집밥 먹기',g:3,n:0,c:0,p:'basket',r:50},{t:'할인·1+1 챙기기',g:2,n:0,c:0,p:'coin',r:40}],ex:[{n:'교통비',d:'12/1',a:30000},{n:'동아리 회비',d:'12/5',a:20000},{n:'통신비',d:'12/7',a:10000}]};
+let S={step:'home',bud:191600,pick:add(td,8),cm:null,tab:0,adding:false,j:null,snd:true,start:131600,pp:0,xp:650,earned:3250,theme:'d',owned:['d'],buy:null,streak:3,last:'',onb:0,introSeen:0,setupDone:false,box:0,fx:0,pulse:0,fresh:-1,coin:3240,pl:{a:1,b:1,c:0},mb:320000,tp:0,cu:1,plDone:0,mcl:[0,0,0,0],col:['base','happy','cheer'],gb:0,groceryList:[],modal:null,proofUrl:'',bf:'all',cd:null,pk:null,log:[],ms:[{t:'장보기 리스트 먼저 쓰기',g:1,n:0,c:0,p:'list',r:30},{t:'배달 대신 집밥 먹기',g:3,n:0,c:0,p:'basket',r:50},{t:'할인·1+1 챙기기',g:2,n:0,c:0,p:'coin',r:40}],ex:[{n:'교통비',d:'12/1',a:30000},{n:'동아리 회비',d:'12/5',a:20000},{n:'통신비',d:'12/7',a:10000}]};
 const isoDay=d=>{const x=new Date(d);return `${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,'0')}-${String(x.getDate()).padStart(2,'0')}`};
 const weekStart=d=>{const x=new Date(d);x.setHours(0,0,0,0);x.setDate(x.getDate()-((x.getDay()+6)%7));return x};
 const weekKey=d=>isoDay(weekStart(d));
+// 이번 주 지킨 돈: 이번 주(월~일)에 보류한 구매 금액만 합산
+const weeklySaved=()=>{const start=weekStart(td),end=add(start,7),from=+start,to=+end;return S.log.filter(l=>l.k==='hold').reduce((sum,l)=>{const time=new Date(l.t).getTime(),amount=Number(l.p)||0;return time>=from&&time<to?sum+Math.max(0,amount):sum},0)};
 S.groceryWeek=S.groceryWeek||weekKey(S.groceryDate?new Date(S.groceryDate+'T00:00:00'):td);
 S.groceryWeeks=S.groceryWeeks||Array.from({length:8},(_,i)=>weekKey(add(weekStart(td),i*7)));
 S.groceryExpenseByWeek=S.groceryExpenseByWeek||{};
@@ -943,7 +983,7 @@ function lvUp(o){if(lv()>o){const rest=Object.keys(PN).filter(n=>!S.col.includes
 function earn(n,q){const o=lv();S.coin+=n;S.earned+=n;if(!q)toast('+'+W(n)+' P');lvUp(o)}
 function gain(n){earn(n)}
 const ORD=['bud','date','ex','limit','home'];
-const go=s=>{if(s==='home'){S.tab=0;S.setupDone=true;}S.cu=1;const d=ORD.indexOf(s)>ORD.indexOf(S.step)?'f':'b';if(s==='limit'){S.start=Math.max(1,av());S.fx=1}S.step=s;render(d);scrollTo(0,0)};
+const go=s=>{if(s==='home'){S.tab=0;S.setupDone=true;}S.cu=1;const d=ORD.indexOf(s)>ORD.indexOf(S.step)?'f':'b';if(s==='limit'){S.start=Math.max(1,av());S.fx=1}S.step=s;render(d);scrollTo(0,0);if(s==='home'&&S.setupDone&&!localStorage.getItem('jarinTutorialDone')){S.tutorialStep=0;S.modal='tutorial';render()}};
 const back=()=>{const i=ORD.indexOf(S.step);if(i<=0){S.step='home';S.tab=0;S.modal=null;render('b');scrollTo(0,0);return}go(ORD[i-1])};
 function needSetup(){if(S.setupDone)return false;S.modal='setupPrompt';render();return true}
 function startSetup(){S.modal=null;go('bud')}
@@ -1062,8 +1102,8 @@ function spawnCoin(){const sc=$('#scene');if(!sc||$('.gc')||S.step!=='home'||S.t
 function homeMain(){const sp_=MB()-S.bud,pc=Math.round(sp_/MB()*100),pl=S.pl,n=(pl.a?1:0)+(pl.b?1:0)+(pl.c?1:0),nx=Math.round((S.earned%500)/5);
  const ws=new Date(td);ws.setDate(td.getDate()-td.getDay());
  const wkh=[0,1,2,3,4,5,6].map(i=>{const d=add(ws,i),has=S.log.some(l=>{const q=new Date(l.t);q.setHours(0,0,0,0);return +q===+d});return `<div class="wd ${+d===+td?'on':''} ${d>td?'fu':''}"><small>${DW[i]}</small><b>${d.getDate()}</b>${has?`<img src="${SP.i_done}" alt="">`:''}</div>`}).join('');
- const w7=S.log.filter(l=>l.k==='hold'&&Date.now()-l.t<6048e5).reduce((a,l)=>a+l.p,0);
- const P=[['a','장보기 리스트 확인하기','필요한 상품을 확인해요','groc'],['b','배달 음식 줄이기','오늘은 배달 대신 집밥을 먹어요','point'],['c','소비 기록 남기기','구매한 내역을 기록해요','receipt']];
+ const w7=weeklySaved();
+ const P=[['a','장보기 리스트 확인하기','필요한 상품을 확인해요','groc'],['b','배달 음식 줄이기','오늘은 배달 대신 집밥을 먹어요','point'],['c','할인 상품 기록하기','할인 상품으로 지출을 아껴요','receipt']];
  return `<section class="hero th-${S.theme} ${S.setupDone?'':'setup-pending'}">${hdr('')}<div class="wk">${wkh}</div>${scene()}
 ${S.setupDone?'':`<button class="setup-inline" onclick="startSetup()"><span><b>기본 설정이 필요해요</b><small>생활비와 날짜를 입력하고 오늘의 한도를 확인하세요.</small></span><strong>설정하기 ›</strong></button>`}
 <div class="big"><small>오늘 쓸 수 있는 돈</small><div class="bn"><span data-cnt="${lim()}">${W(lim())}</span>원</div>
@@ -1106,6 +1146,28 @@ function addGroceryExpense(){const name=$('#gbItem')?.value.trim(),amount=Number
 function removeGroceryExpense(i){const x=S.groceryExpenses[i];if(!x)return;S.groceryExpenses.splice(i,1);S.groceryExpenseByWeek[S.groceryWeek]=S.groceryExpenses;S.gb=Math.max(0,S.gb-x.a);S.bud+=x.a;render()}
 function gbAdd(n){S.gb+=n;S.bud-=n;snd('coin');if(S.gb>50000){toast('예산 초과!');snd('bad')}render()}
 function gbAddCustom(){const el=$('#gbCustom'),n=Number((el?.value||'').replace(/[^0-9]/g,''));if(!n||n<1)return toast('사용한 금액을 입력해 주세요');gbAdd(n)}
+let tutorialResizeBound=false;function tutorialPosition(){
+ const ov=document.querySelector('.tutorial-overlay'),focus=document.getElementById('tutorialFocus'),copy=ov?.querySelector('.tutorial-copy');
+ if(!ov||!focus||!copy)return;
+ if(!tutorialResizeBound){window.addEventListener('resize',tutorialPosition);window.addEventListener('orientationchange',tutorialPosition);tutorialResizeBound=true}
+ copy.style.top=window.innerHeight<680?'10%':'12%';
+ copy.style.bottom='auto';copy.style.transform='none';
+ const selector=ov.dataset.target;
+ if(!selector){focus.classList.add('no-target');return}
+ const el=document.querySelector(selector);
+ if(!el){focus.classList.add('no-target');return}
+ focus.classList.remove('no-target');
+ const r=el.getBoundingClientRect(),pad=6;
+ focus.style.left=Math.max(8,r.left-pad)+'px';
+ focus.style.top=Math.max(8,r.top-pad)+'px';
+ focus.style.width=Math.min(window.innerWidth-16,r.width+pad*2)+'px';
+ focus.style.height=Math.min(window.innerHeight-16,r.height+pad*2)+'px';
+ focus.style.borderRadius='14px';
+}
+function tutorialGo(step){S.tutorialStep=Math.max(0,Math.min(5,step));const tabs=[0,0,1,2,3,4];S.tab=tabs[S.tutorialStep]||0;S.modal='tutorial';render();scrollTo(0,0);requestAnimationFrame(()=>requestAnimationFrame(tutorialPosition))}
+function tutorialNext(){if((S.tutorialStep||0)>=5){localStorage.setItem('jarinTutorialDone','1');S.tab=0;S.modal=null;render();scrollTo(0,0);toast('자린굴비 사용법을 확인했어요!');return}tutorialGo((S.tutorialStep||0)+1)}
+function tutorialPrev(){tutorialGo((S.tutorialStep||0)-1)}
+function tutorialSkip(){localStorage.setItem('jarinTutorialDone','1');S.modal=null;render()}
 let proofStream=null;
 function openBaemin(){
  // 모바일에서는 배민 웹 주소가 앱 설치 여부에 따라 앱으로 연결될 수 있습니다.
@@ -1234,6 +1296,7 @@ function me(){const T=LT(lv()),nx=Math.round((S.earned%500)/5),H=S.log.filter(l=
  <button class="my-v2-tile" onclick="S.modal='badgeManage';render()"><b>활동 배지</b><small>실천 기록 확인</small><i>›</i></button>
  <button class="my-v2-tile" onclick="S.modal='settingsManage';render()"><b>앱 설정</b><small>생활비와 환경 설정</small><i>›</i></button>
  </div></section>
+ <button class="my-v2-share" onclick="S.tutorialStep=0;tutorialGo(0)"><span><b>사용 방법 다시 보기</b><small>굴비와 함께 기능 살펴보기</small></span><strong>›</strong></button>
  <button class="my-v2-share" onclick="openSavingsShare()"><span><b>절약 기록 공유하기</b><small>나의 소비 습관을 이미지로 남겨요.</small></span><strong>›</strong></button>
  <p class="my-v2-foot">자린굴비 · 내 돈에 맞춰, 남은 날을 설계하다.</p></main>`}
 function manageSheet(){
@@ -1307,7 +1370,7 @@ function missionSheet(){
   const won=n=>W(Math.max(0,Math.round(n||0)))+'원';
   const days=Array.from({length:7},(_,i)=>{const d=new Date(td);d.setDate(td.getDate()-(6-i));const amount=S.log.filter(l=>l.k==='buy').filter(l=>{const x=new Date(l.t);return x.getFullYear()===d.getFullYear()&&x.getMonth()===d.getMonth()&&x.getDate()===d.getDate()}).reduce((a,l)=>a+(Number(l.p)||0),0);return{d,amount}});
   const maxDay=Math.max(1,...days.map(x=>x.amount)),weekTotal=days.reduce((a,x)=>a+x.amount,0);
-  const body=S.modal==='reportCategories'?`<div class="report-popup-total"><small>${yy}년 ${mm+1}월 구매 지출</small><b>${won(total)}</b></div><div class="report-pie-layout"><div class="report-pie" style="background:${pie}"><div class="report-pie-hole"><b>${rows.length}</b><small>카테고리</small></div></div><div class="report-pie-legend">${rows.length?rows.map(([k,name],i)=>`<div><i style="background:${colors[i%colors.length]}"></i><span>${name}</span><b>${total?Math.round(cats[k]/total*100):0}%</b></div>`).join(''):'<p class="report-empty">구매 기록이 쌓이면 원그래프가 표시돼요.</p>'}</div></div><div class="report-popup-rows">${rows.map(([k,name])=>`<div><span>${name}</span><b>${won(cats[k])}</b></div>`).join('')}</div>`:`<div class="report-popup-total"><small>최근 7일 실제 구매 금액</small><b>${won(weekTotal)}</b></div><div class="report-trend report-trend-popup">${days.map(o=>`<div class="report-day"><div class="report-day-bar"><i style="height:${o.amount?Math.max(5,o.amount/maxDay*100):0}%"></i></div><b>${o.amount?W(o.amount):'–'}</b><small>${DW[o.d.getDay()]}</small></div>`).join('')}</div><div class="report-popup-rows"><div><span>구매가 가장 많았던 날</span><b>${days.some(x=>x.amount)?`${days.reduce((a,b)=>a.amount>b.amount?a:b).d.getMonth()+1}/${days.reduce((a,b)=>a.amount>b.amount?a:b).d.getDate()}`:'-'}</b></div><div><span>일평균 지출</span><b>${won(weekTotal/7)}</b></div></div>`;
+  const body=S.modal==='reportCategories'?`<div class="report-popup-total"><small>${yy}년 ${mm+1}월 구매 지출</small><b>${won(total)}</b></div><div class="report-pie-layout"><div class="report-pie" style="background:${pie}"><div class="report-pie-hole"><b>${rows.length}</b><small>카테고리</small></div></div><div class="report-pie-legend">${rows.length?rows.map(([k,name],i)=>`<div><i style="background:${colors[i%colors.length]}"></i><span>${name}</span><b>${total?Math.round(cats[k]/total*100):0}%</b></div>`).join(''):'<p class="report-empty">구매 기록이 쌓이면<br><span style="display:inline-block;margin-left:1em">원그래프가 표시돼요.</span></p>'}</div></div><div class="report-popup-rows">${rows.map(([k,name])=>`<div><span>${name}</span><b>${won(cats[k])}</b></div>`).join('')}</div>`:`<div class="report-popup-total"><small>최근 7일 실제 구매 금액</small><b>${won(weekTotal)}</b></div><div class="report-trend report-trend-popup">${days.map(o=>`<div class="report-day"><div class="report-day-bar"><i style="height:${o.amount?Math.max(5,o.amount/maxDay*100):0}%"></i></div><b>${o.amount?W(o.amount):'–'}</b><small>${DW[o.d.getDay()]}</small></div>`).join('')}</div><div class="report-popup-rows"><div><span>구매가 가장 많았던 날</span><b>${days.some(x=>x.amount)?`${days.reduce((a,b)=>a.amount>b.amount?a:b).d.getMonth()+1}/${days.reduce((a,b)=>a.amount>b.amount?a:b).d.getDate()}`:'-'}</b></div><div><span>일평균 지출</span><b>${won(weekTotal/7)}</b></div></div>`;
   return `<div class="ov c report-popup-overlay" onclick="if(event.target===this){S.modal=null;render()}"><div class="sh report-popup" role="dialog" aria-modal="true"><div class="manage-head"><h3>${S.modal==='reportCategories'?'카테고리별 지출':'최근 7일 소비 흐름'}</h3><button onclick="S.modal=null;render()">닫기</button></div>${body}</div></div>`;
  }
  if(S.modal==='groceryMissions'){
@@ -1324,17 +1387,29 @@ function missionSheet(){
  }
  if(S.modal==='groceryMissionList')return `<div class="ov c grocery-mission-overlay" onclick="if(event.target===this){S.modal='groceryMissions';render()}"><div class="sh grocery-mission-sheet mission-add-sheet" role="dialog" aria-modal="true" aria-label="장보기 리스트 작성"><div class="manage-head"><h3>장보기 리스트 작성</h3><button onclick="S.modal='groceryMissions';render()">닫기</button></div><p class="sbt">장볼 상품을 추가해 주세요.</p><div class="mission-add-fields"><input class="inp" id="missionGroceryName" placeholder="상품명 입력"><input class="inp" id="missionGroceryQty" placeholder="수량 입력 (선택)"><button class="btn" onclick="addMissionGroceryItem()">리스트에 추가</button></div></div></div>`;
  if(S.modal==='groceryDates')return `<div class="ov c" onclick="if(event.target===this){S.modal=null;render()}"><div class="sh grocery-date-sheet" role="dialog" aria-modal="true" aria-label="장보기 주간 선택"><div class="manage-head"><h3>장보기 주간 선택</h3><button onclick="S.modal=null;render()">닫기</button></div><p class="sbt">장볼 주간을 선택해 주세요. 월요일부터 일요일까지 한 주로 계산해요.</p><div class="grocery-date-options">${S.groceryWeeks.map(v=>`<button class="grocery-date-option ${v===S.groceryWeek?'selected':''}" onclick="selectGroceryWeek('${v}')"><span>${groceryWeekLabel(v)}</span><b>${v===S.groceryWeek?'선택됨':'선택'}</b></button>`).join('')}</div><div class="grocery-date-add"><label for="groceryWeekNew">새 주간 추가 (해당 주의 날짜 선택)</label><input id="groceryWeekNew" type="date" value="${S.groceryWeek||weekKey(td)}"><button class="btn" onclick="addGroceryWeek(document.getElementById('groceryWeekNew').value)">주간 추가</button></div></div></div>`;
- if(S.modal==='setupPrompt')return `<div class="ov c"><div class="sh" role="dialog" aria-modal="true"><p class="h3">기본 설정이 아직 안 되어 있어요</p><p class="sbt">남은 생활비와 다음 생활비 날짜를 먼저 설정하면 오늘의 소비 한도와 구매 판단을 정확하게 볼 수 있어요.</p><button class="btn" onclick="startSetup()">기본 설정하기</button><button class="btn w" onclick="S.modal=null;render()">나중에 하기</button></div></div>`;
+ if(S.modal==='setupPrompt')return `<div class="ov c"><div class="sh" role="dialog" aria-modal="true"><p class="h3">기본 설정이 아직 안 되어 있어요</p><p class="sbt">남은 생활비와 다음 생활비 날짜를 먼저 설정하면<br><span style="display:inline-block;margin-left:1em">오늘의 소비 한도와 구매 판단을 정확하게 볼 수 있어요.</span></p><button class="btn" onclick="startSetup()">기본 설정하기</button><button class="btn w" onclick="S.modal=null;render()">나중에 하기</button></div></div>`;
 
  if(S.modal==='baemin')return `<div class="ov c" onclick="if(event.target===this){S.modal=null;render()}"><div class="sh" role="dialog" aria-label="배달의민족 연결 확인"><div class="modal-symbol">↗</div><p class="h3" style="margin:8px 0">배달의민족 앱을 열까요?</p><p class="sbt">배달 대신 집밥 먹기 미션을 위해 배달의민족으로 이동할 수 있어요. 앱이 설치되어 있지 않으면 웹페이지가 열립니다.</p><button class="btn" onclick="openBaemin()">배달의민족 열기</button><button class="btn w" onclick="S.modal=null;render()">취소</button></div></div>`;
  if(S.modal==='baeminDone')return `<div class="ov c"><div class="sh" role="dialog"><p class="h3">오늘 배달 대신 집밥을 먹었나요?</p><p class="sbt">배달 음식을 줄이고 집에서 식사했다면 완료를 눌러주세요.</p><button class="btn" onclick="confirmHomeMeal()">네, 집밥 먹었어요</button><button class="btn w" onclick="S.modal=null;render()">아직이에요</button></div></div>`;
  if(S.modal==='camera')return `<div class="ov c" onclick="if(event.target===this){S.modal=null;render()}"><div class="sh" role="dialog" aria-label="할인 인증 촬영"><div class="camera-symbol" aria-hidden="true"><svg viewBox="0 0 48 48" width="30" height="30" fill="none"><path d="M8 16.5A3.5 3.5 0 0 1 11.5 13h5l2.4-3h10.2l2.4 3h5A3.5 3.5 0 0 1 40 16.5v19a3.5 3.5 0 0 1-3.5 3.5h-25A3.5 3.5 0 0 1 8 35.5v-19Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><circle cx="24" cy="25" r="7" stroke="currentColor" stroke-width="2.4"/><path d="M13 18h4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></div><p class="h3 camera-title">할인 태그를 촬영해 주세요</p><p class="sbt">할인·1+1 가격표, 행사 태그 또는 영수증을 촬영해 주세요. 카메라를 켜면 브라우저에서 카메라 접근 권한을 요청합니다.</p><input id="proofPhoto" type="file" accept="image/*" capture="environment" style="display:none" onchange="proofSelected(this)"><button class="btn" onclick="startCamera()">카메라 권한 허용하고 켜기</button><button class="btn w" onclick="chooseProof()">사진 보관함에서 선택</button><button class="btn w" onclick="stopCamera();S.modal=null;render()">취소</button></div></div>`;
  if(S.modal==='cameraLive')return `<div class="ov c"><div class="sh" role="dialog" aria-label="카메라 촬영"><p class="h3">할인 태그 또는 영수증을 비춰주세요</p><video id="proofVideo" autoplay playsinline muted style="display:block;width:100%;max-height:52vh;object-fit:cover;border-radius:16px;background:#191919"></video><button class="btn" onclick="takeProof()">사진 촬영</button><button class="btn w" onclick="stopCamera();S.modal='camera';render()">뒤로</button></div></div>`;
  if(S.modal==='proofReady')return `<div class="ov c"><div class="sh" role="dialog"><p class="h3">사진을 확인해 주세요</p>${S.proofUrl?`<img src="${S.proofUrl}" alt="촬영한 할인 태그 또는 영수증" style="width:100%;max-height:300px;object-fit:contain;border-radius:14px;background:#f5f3ef">`:''}<p class="sbt">사진 확인 후 인증을 기록할 수 있어요. 사진은 이 화면에서 미리보기로만 사용합니다.</p><button class="btn" onclick="confirmDiscount()">인증 완료</button><button class="btn w" onclick="S.modal='camera';render()">다시 촬영</button></div></div>`;
+ if(S.modal==='tutorial'){
+  const steps=[
+   {title:'굴비와 절약을 시작해요',desc:'자린굴비의 주요 기능을 간단히 살펴볼게요.',tab:0,target:null},
+   {title:'오늘의 소비 한도',desc:'오늘 쓸 수 있는 금액과 절약 현황을 확인해요.',tab:0,target:'.big'},
+   {title:'장보기 지출 기록',desc:'구매한 항목과 실제 지출 금액을 기록해요.',tab:1,target:'.grocery-spend-panel-first'},
+   {title:'나의 기록',desc:'보류하거나 구매한 상품을 여기서 다시 확인해요.',tab:2,target:'.vault-list-head'},
+   {title:'구매 리포트',desc:'최근 지출과 소비 흐름을 확인해요.',tab:3,target:'.report-statrow'},
+   {title:'마이페이지',desc:'나의 절약 기록과 활동을 모아봐요.',tab:4,target:'.my-v2-stats'}
+  ];
+  const i=Math.max(0,Math.min(5,S.tutorialStep||0)),v=steps[i];
+  return `<div class="tutorial-overlay ${i===0?'intro':''}" role="dialog" aria-modal="true" aria-label="자린굴비 사용 안내" data-target="${v.target||''}"><div class="tutorial-shade" ${v.target?'style="display:none"':''}></div><div class="tutorial-focus ${v.target?'':'no-target'}" id="tutorialFocus"></div><button class="tutorial-close" onclick="tutorialSkip()" aria-label="튜토리얼 닫기">×</button><div class="tutorial-copy"><div class="tutorial-step">${i+1} / ${steps.length}</div><h2>${v.title}</h2><p>${v.desc}</p></div><div class="tutorial-footer"><div class="tutorial-dots">${steps.map((_,n)=>`<i class="${n===i?'on':''}"></i>`).join('')}</div><div class="tutorial-nav"><button class="tutorial-prev" onclick="tutorialPrev()" ${i===0?'disabled':''}>이전</button><button class="tutorial-next" onclick="tutorialNext()">${i===5?'완료':'다음'}</button></div><div class="tutorial-start"><button onclick="tutorialSkip()">바로 시작하기</button></div></div></div>`;
+ }
  return '';
 }
 function render(dir=''){const y=scrollY;$('#app').innerHTML=`<div class="pg ${dir}">${({bud,date,ex,limit,home})[S.step]()}</div>`+(S.j?sheet():'')+(S.cd!=null?cardSheet():'')+(S.pk?packSheet():'')+(S.noti?notiSheet():'')+(S.buy?themeSheet():'')+(S.disc?discSheet():'')+(S.modal?((['themeManage','dexManage','badgeManage','settingsManage','savingsShare'].includes(S.modal))?manageSheet():missionSheet()):'');if(!dir)scrollTo(0,y);after()}
-function after(){amb();const t={bud:1,date:2,ex:3}[S.step]||0,b=$('.pgb i');
+function after(){amb();if(S.modal==='tutorial')requestAnimationFrame(()=>requestAnimationFrame(tutorialPosition));const t={bud:1,date:2,ex:3}[S.step]||0,b=$('.pgb i');
  if(b){requestAnimationFrame(()=>requestAnimationFrame(()=>{b.style.width=t/3*100+'%';$('.av').style.left=t/3*100+'%'}));S.pp=t}
  if(S.pulse){S.pulse=0;hop($('.r2 .sp'));const n=$('.note');n&&n.classList.add('pop');snd('coin')}
  if(S.fx&&S.step==='limit'){S.fx=0;const n=$('.num .n');setTimeout(()=>{if(S.step!=='limit')return;tw(0,lim(),1200,v=>n.textContent=W(v))},800);setTimeout(()=>{if(S.step!=='limit')return;const r=$('.rc').getBoundingClientRect();boom(r.left+r.width/2,r.top+30);snd('win');hop($('.scr>.sp'));if(!S.onb){S.onb=1;gain(30)}},2100)}
@@ -1811,6 +1886,50 @@ html,body,button,input,textarea,select{font-family:var(--ff)!important}
 .discl .discr:active{background:#E96B2C!important}
 .discl .discn b,.discl .discn small,.discl .discgo{color:#fff!important}
 .discl .discn small{opacity:.9!important}
+</style>
+<style id="qa-layout-copy-fixes-20261214">
+/* 홈의 할인 기록 진입 문구 */
+.hero .plan-card,
+.hero .plan-item,
+.hero .today-plan-card{min-width:0}
+
+/* 장보기 리스트: 제목, 진행 수, 추가 버튼과 입력칸의 기준선을 통일 */
+.grocery-list-lower-stack{transform:none!important;margin-top:0!important}
+.grocery-list-panel{width:100%!important;box-sizing:border-box!important}
+.grocery-list-head{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:12px!important}
+.grocery-list-head>div{min-width:0!important}
+.grocery-list-head>button{flex:none!important;white-space:nowrap!important}
+.grocery-add-row{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(76px,.42fr) 58px!important;align-items:stretch!important;gap:8px!important;width:100%!important;box-sizing:border-box!important}
+.grocery-add-row>*{min-width:0!important;width:100%!important;box-sizing:border-box!important}
+.grocery-add-row .inp{height:48px!important}
+.grocery-add-row .btn{height:48px!important;min-height:48px!important;padding:0 8px!important}
+
+/* 최근 7일 소비 흐름: 날짜·금액·막대 폭을 동일한 7열로 정렬 */
+.report-popup{width:min(calc(100vw - 32px),680px)!important;box-sizing:border-box!important}
+.report-popup .manage-head{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:12px!important}
+.report-popup .manage-head h3{min-width:0!important;line-height:1.25!important}
+.report-trend-popup{display:grid!important;grid-template-columns:repeat(7,minmax(0,1fr))!important;gap:10px!important;align-items:end!important;height:190px!important;padding:12px 0 22px!important;box-sizing:border-box!important}
+.report-trend-popup .report-day{display:grid!important;grid-template-rows:minmax(0,1fr) auto auto!important;align-items:end!important;justify-items:center!important;gap:7px!important;height:100%!important;min-width:0!important}
+.report-trend-popup .report-day-bar{width:100%!important;height:100%!important;min-height:0!important;display:flex!important;align-items:flex-end!important;justify-content:center!important;border-radius:16px!important}
+.report-trend-popup .report-day-bar i{width:68%!important;min-height:4px!important;border-radius:12px 12px 5px 5px!important}
+.report-trend-popup .report-day b{font-size:clamp(9px,2.2vw,13px)!important;line-height:1.1!important;white-space:nowrap!important;color:#858585!important}
+.report-trend-popup .report-day small{font-size:12px!important;line-height:1.2!important;font-weight:700!important}
+.report-popup-rows{margin-top:0!important}
+.report-popup-rows>div{align-items:center!important;min-height:54px!important;box-sizing:border-box!important}
+.report-popup-rows>div span{line-height:1.35!important}
+.report-popup-rows>div b{white-space:nowrap!important;text-align:right!important}
+
+/* 마이페이지 프레임을 홈·장보기 플랜과 같은 가로 폭으로 확장 */
+.my-v2{width:100%!important;max-width:none!important;min-width:0!important;box-sizing:border-box!important;align-self:stretch!important;margin-left:0!important;margin-right:0!important}
+.my-v2>*{max-width:none!important;min-width:0!important;box-sizing:border-box!important}
+.my-v2-level,.my-v2-stats,.my-v2-section,.my-v2-share{width:100%!important;box-sizing:border-box!important}
+.my-v2-grid{width:100%!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}
+@media(max-width:390px){
+ .grocery-add-row{grid-template-columns:minmax(0,1fr) 68px 54px!important;gap:6px!important}
+ .report-trend-popup{gap:6px!important;height:170px!important}
+ .report-trend-popup .report-day b{font-size:9px!important}
+ .report-trend-popup .report-day small{font-size:11px!important}
+}
 </style>
 </body>
 </html>
@@ -2504,24 +2623,27 @@ html,body,button,input,textarea,select{font-family:var(--ff)!important}
 </style>
 
 <style id="purchase-judge-category-text-layout">
-/* 픽토그램 제거에 맞춰 카테고리를 텍스트 중심 2열 레이아웃으로 재구성 */
+/* 카테고리를 한 줄에 흐르는 작은 토글 칩으로 표시 */
 .judge-sheet .judge-section .cats{
-  display:grid!important;
-  grid-template-columns:repeat(2,minmax(0,1fr))!important;
-  gap:8px!important;
+  display:flex!important;
+  flex-wrap:wrap!important;
+  align-items:center!important;
+  gap:6px!important;
   margin:0!important;
 }
 .judge-sheet .judge-section .cats .ct{
-  display:flex!important;
+  display:inline-flex!important;
+  flex:0 0 auto!important;
   align-items:center!important;
   justify-content:center!important;
+  width:auto!important;
   min-width:0!important;
-  min-height:42px!important;
-  padding:9px 10px!important;
-  border-radius:11px!important;
+  min-height:30px!important;
+  padding:5px 12px!important;
+  border-radius:999px!important;
   gap:0!important;
-  font-size:13px!important;
-  line-height:1.25!important;
+  font-size:12px!important;
+  line-height:1.2!important;
   font-weight:600!important;
   white-space:nowrap!important;
 }
